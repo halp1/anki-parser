@@ -1,0 +1,17 @@
+{
+	"name": "anki-parser",
+	"module": "index.ts",
+	"type": "module",
+	"private": true,
+	"devDependencies": {
+		"@types/bun": "latest"
+	},
+	"peerDependencies": {
+		"typescript": "^5"
+	},
+	"dependencies": {
+		"@types/minimist": "^1.2.5",
+		"minimist": "^1.2.8",
+		"anki-apkg-parser": "file:./anki-apkg-parser"
+	}
+}
